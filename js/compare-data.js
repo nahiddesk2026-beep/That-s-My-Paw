@@ -212,7 +212,7 @@ window.COMPARISONS = [
   },
 
 {
-    id: "dog-essentials",
+    id: "dog-essentials 2",
     pet: "cats",
     title: "Dog Essentials Comparison Comparison",
     intro: "Compare three everyday essentials for dogs side by side.",
