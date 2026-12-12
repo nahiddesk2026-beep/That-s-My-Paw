@@ -214,7 +214,7 @@ window.COMPARISONS = [
 {
     id: "dog-essentials",
     pet: "cats",
-    title: "Dog Essentials Comparison",
+    title: "Dog Essentials Comparison Comparison",
     intro: "Compare three everyday essentials for dogs side by side.",
     products: ["dog-orthopedic-bed", "dog-no-pull-harness", "dog-puzzle-toy"],
     short: ["Dog Bed", "Harness", "Puzzle Toy"],
